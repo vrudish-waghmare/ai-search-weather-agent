@@ -1,3 +1,12 @@
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)](https://www.langchain.com/)
+[![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)](https://groq.com/)
+[![Tavily](https://img.shields.io/badge/Tavily-0055FF?style=for-the-badge)](https://tavily.com/)
+[![Weatherstack](https://img.shields.io/badge/Weatherstack-0077B5?style=for-the-badge)](https://weatherstack.com/)
+[![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge)](https://requests.readthedocs.io/)
+
+
 # InfoPilot AI
 
 InfoPilot AI is a conversational assistant for web research and current weather. It uses a LangChain agent to decide when to search the web with Tavily or retrieve live weather from Weatherstack, then generates a response with Groq.
@@ -8,6 +17,10 @@ InfoPilot AI is a conversational assistant for web research and current weather.
 - Get current weather, including temperature, conditions, and humidity.
 - Continue a conversation in a Streamlit chat interface.
 - Run a simple command-line example with the LangChain agent.
+
+[![Open Live App](https://img.shields.io/badge/Live%20App-Open%20InfoPilot%20AI-FF4B4B?logo=streamlit&logoColor=white)](https://ai-search-weather-agent.streamlit.app/)
+[![View Source](https://img.shields.io/badge/GitHub-View%20Source-181717?logo=github&logoColor=white)](https://github.com/vrudish-waghmare/ai-search-weather-agent)
+
 
 ## Technologies
 
